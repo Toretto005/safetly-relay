@@ -1,8 +1,8 @@
-# Corelais
+# Safetly Relay
 
 **A parcel logistics platform built around local pickup and drop-off points.**
 
-Corelais connects the teams that manage parcels with the local service locations where people hand them over or collect them. It brings those workflows into one web application, from tracking parcel activity to finding a relay point and viewing a digital receipt.
+Safetly Relay connects the teams that manage parcels with the local service locations where people hand them over or collect them. It brings those workflows into one web application, from tracking parcel activity to finding a relay point and viewing a digital receipt.
 
 ## What I worked on
 
