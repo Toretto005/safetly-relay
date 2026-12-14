@@ -1,14 +1,35 @@
 # Corelais
 
-Corelais is a parcel logistics platform built around relay points. A relay point is a local service location where parcel handoffs can happen closer to the people sending or receiving them. Corelais brings the teams, service locations, and parcel operations involved in those handoffs into one application.
+**A parcel logistics platform built around local pickup and drop-off points.**
+
+Corelais connects the teams that manage parcels with the local service locations where people hand them over or collect them. It brings those workflows into one web application, from tracking parcel activity to finding a relay point and viewing a digital receipt.
 
 ## What I worked on
 
-I worked on the web platform that connects day-to-day operations with the public-facing services people use to find relay points and access digital receipts. The application includes:
+| Area | What the application delivers |
+| --- | --- |
+| **Operations dashboards** | Dedicated workspaces for back-office staff, logistics teams, relay-point operators, and service companies. |
+| **Parcel operations** | Interfaces for managing parcel activity, scanning QR codes and barcodes, and generating labels. |
+| **Relay-point discovery** | Public listings and interactive maps that help people find service locations. |
+| **Digital receipts** | Customer-facing receipt views and tools for generating PDF documents. |
+| **Operational reporting** | Charts for parcel volumes, status distribution, and performance metrics. |
 
-- **Operations dashboards** for back-office staff, logistics teams, relay-point operators, and service companies.
-- **Parcel workflows** that give operations teams a dedicated place to manage parcel activity.
-- **Public relay-point listings** that help people find service locations.
-- **Digital receipts** that let people view parcel receipts online.
+## Tech stack
 
-The project focuses on a practical question in last-mile logistics: how can the people managing a parcel and the people using a relay point each get the information they need for the next handoff?
+| Layer | Technologies |
+| --- | --- |
+| Web application | Next.js, React, TypeScript |
+| UI and forms | Tailwind CSS, Radix UI, React Hook Form, Zod |
+| Data and authentication | Supabase and PostgreSQL |
+| Maps | Leaflet and MapLibre GL |
+| Reporting | Recharts |
+| Scanning and documents | ZXing, React PDF, pdf-lib |
+| Runtime and packaging | Node.js and Docker |
+
+## How the pieces fit together
+
+- **Back-office and logistics teams** use dashboards to manage parcel activity and review operating metrics.
+- **Relay-point operators** work with parcels at the handoff, where scanning and labels connect the physical parcel to its digital record.
+- **Customers** use a public map to locate a relay point and can view their receipt online.
+
+The project gave me experience building for several audiences in one application. The workflows connect geospatial discovery, physical parcel handling, and digital records, with a different interface for each role.
